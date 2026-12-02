@@ -1,0 +1,10 @@
+I’ve reviewed the changes, CI logs, and scan comparison reports for all seven images. The smoke tests passed. Below are my findings:
+
+1. Ruby 3.4 Alpine: JSON was upgraded to 2.19.9, and the tests passed. This image is missing from the scan comparison reports. Could you include it?
+2. Ruby 3.3 Alpine & Debian 13: Reviewed the net-imap 0.4.25 fixes and tests. The vulnerabilities still appear in the reports. Could you confirm how these will be handled?
+3. Python 3.12 Debian 12 — SQLite:
+    * During the initial review, identified that the image was using SQLite 3.51.2 and raised it for further investigation.
+    * Following my feedback, ross pushed a change upgrading SQLite from 3.51.2 to 3.54.1.
+4. Python 3.14 Debian 13: The smoke tests passed, but the OpenSSL findings remain. Since temporary suppression is being used, could you share the risk-acceptance approval and expiry date?
+5. Node 22 & 24 Alpine: Reviewed the npm dependency updates. The glob and minimatch findings appear resolved in both images.
+6. Scan comparison: Reviewed the baseline and updated reports. Could you also share the full, unfiltered results to confirm no new High/Critical vulnerabilities were introduced?
