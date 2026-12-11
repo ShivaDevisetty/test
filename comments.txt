@@ -1,0 +1,12 @@
+Completed my AppSec review of PR #242.
+
+* Reviewed the changes across all seven base images and the supporting CI/test results.
+* Verified the Ruby JSON and net-imap fixes.
+* Confirmed the SQLite 3.54.1 upgrade and compatibility tests.
+* Reviewed the Node 22/24 vulnerabilities, with the remaining findings tracked separately under SEC-3979.
+* Verified the existing Python 3.14 OpenSSL suppression rule in Invicti ASPM.
+* Confirmed the original fixes remain intact after the rollback.
+
+No further concerns with the validated changes.
+
+Approved from AppSec.
